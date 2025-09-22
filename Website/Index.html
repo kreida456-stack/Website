@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pricing</title>
+    <link rel="stylesheet" href="Style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="topnav" id="myTopnav">
+        <div class="hidden-nav">
+            <a style="float: left; padding-bottom: 7px; align-items: center;" class="first-element">
+                <div class="brand" style="float: left;"></div>
+                HTML/CSS can do it all
+            </a>
+            <label class="hamburger">
+                <input type="checkbox" id="dropdownToggle" />
+            </label>
+        </div>
+        <div class="dropdown-content">
+            <a href="\Website\Contact.html">Contact</a>
+            <a href="\Website\MeetTheTeam.html">Team</a>
+            <a class="active">Pricing</a>
+        </div>
+        <div class="main-nav">
+            <a style="float: left; padding-bottom: 7px; justify-items: center;" class="first-element">
+                <div class="brand" style="float: left;"></div>
+                HTML/CSS can do it all
+            </a>
+            <a style="float: right;" href="\Website\Contact.html">Contact</a>
+            <a style="float: right;" href="\Website\MeetTheTeam.html">Team</a>
+            <a style="float: right;" class="active">Pricing</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="plans-container">
+            <div class="plans-container-heading">
+                <h1>Simple plans for teams of any size</h1>
+                <h3>Toggle monthly-yearly pricing, meet our team, or reach out - no JavaScript required.</h3>
+            </div>
+            <div class="switch_monthly">
+                <h3 class="toggle_header">Monthly</h3>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-button">
+                    <span class="slider round"></span>
+                </label>
+                <h3 class="toggle_header">Yearly</h3>
+                <h3 id="discount">-20%</h3>
+            </div>
+            <div class="choices">
+                <div class="plan">
+                    <h1 class="package_name">Basic</h1>
+                    <h4 class="desc">Great for getting started with simple projects.</h4>
+                    <div class="price_line">
+                        <h1 class="price_monthly">€9</h1>
+                        <h1 class="price_yearly">€87</h1>
+                        <h4 class="desc"> /seat</h4>
+                    </div>
+                    <ul>
+                        <li>Up to 3 projects</li>
+                        <li>Community support</li>
+                        <li>Email reports</li>
+                    </ul>
+                    <button type="button" class="plan-button">Choose Basic</button>
+                </div>
+                <div class="plan Pro">
+                    <div class="ribbon">Most Popular</div>
+                    <h1 class="package_name">Pro</h1>
+                    <h4 class="desc">For growing teams that need collaboration tools.</h4>
+                    <div class="price_line">
+                        <h1 class="price_monthly">€19</h1>
+                        <h1 class="price_yearly">€183</h1>
+                        <h4 class="desc"> /seat</h4>
+                    </div>
+                    <ul>
+                        <li>Unlimited projects</li>
+                        <li>Team workspaces</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <button type="button" class="plan-button">Choose Pro</button>
+                </div>
+                <div class="plan">
+                    <h1 class="package_name">Premium</h1>
+                    <h4 class="desc">All features unlocked with advanced controls.</h4>
+                    <div class="price_line">
+                        <h1 class="price_monthly">€39</h1>
+                        <h1 class="price_yearly">€375</h1>
+                        <h4 class="desc"> /seat</h4>
+                    </div>
+                    <ul>
+                        <li>Advanced analytics</li>
+                        <li>SSO & roles</li>
+                        <li>Dedicated manager</li>
+                    </ul>
+                    <button type="button" class="plan-button">Choose Premium</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© Your First Project at Dev.al, built with pure HTML & CSS for learning.</p>
+    </footer>
+</body>
+
+</html>

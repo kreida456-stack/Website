@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="Style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="topnav" id="myTopnav">
+        <div class="hidden-nav">
+            <a style="float: left; padding-bottom: 7px; align-items: center;" class="first-element">
+                <div class="brand" style="float: left;"></div>
+                HTML/CSS can do it all
+            </a>
+            <label class="hamburger">
+                <input type="checkbox" id="dropdownToggle" />
+            </label>
+        </div>
+        <div class="dropdown-content">
+            <a class="active">Contact</a>
+            <a href="\Website\MeetTheTeam.html">Team</a>
+            <a href="\Website\Index.html">Pricing</a>
+        </div>
+        <div class="main-nav">
+            <a style="float: left; padding-bottom: 7px; justify-items: center;" class="first-element">
+                <div class="brand" style="float: left;"></div>
+                HTML/CSS can do it all
+            </a>
+            <a style="float: right;" class="active">Contact</a>
+            <a style="float: right;" href="\Website\MeetTheTeam.html">Team</a>
+            <a style="float: right;" href="\Website\Index.html">Pricing</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="contact-tab">
+            <div class="top-text">
+                <h1>Contact Us</h1>
+                <h3>We usually reply within one business day.</h3>
+            </div>
+            <div class="form_wrapper">
+                <form class="contact">
+                    <div class="full_name left_column">
+                        <label for="full_name" class="full_name">Full name</label><br>
+                        <input type="text" name="full_name" placeholder="Ardit Shala" class="full_name" required><br>
+                    </div>
+                    <div class="email right_column">
+                        <label for="email">Email</label><br>
+                        <input type="email" name="email" placeholder="you@example.com"><br>
+                    </div>
+                    <div class="phone left_column">
+                        <label for="tel">Phone</label><br>
+                        <input type="tel" name="tel" placeholder="+355 69 123 4567">
+                        <p>Format: digits, spaces, +, -, {}</p><br>
+                    </div>
+                    <div class="company right_column">
+                        <label for="company">Company</label><br>
+                        <input type="text" name="company" placeholder="Aurora LLC"><br>
+                    </div>
+                    <div class="subject left_column">
+                        <label for="subject">Subject</label><br>
+                        <input type="text" name="subject" required><br>
+                    </div>
+                    <div class="topic right_column">
+                        <label for="tel">Topic</label><br>
+                        <select type="" name="tel" aria-placeholder="Select a topic...">
+                            <option value="sales">Sales</option>
+                            <option value="support">Support</option>
+                            <option value="billing">Billing</option>
+                            <option value="partner">Partners</option>
+                        </select>
+                    </div>
+                    <div class="message both_columns">
+                        <label type="message">Message</label><br>
+                        <textarea placeholder="Tell us about your needs..." required></textarea>
+                    </div>
+                    <div class="date left_column">
+                        <label for="date">Preferred date</label><br>
+                        <input type="date" name="date"><br>
+                    </div>
+                    <div class="time right_column">
+                        <label for="time">Preferred time</label><br>
+                        <input type="time" name="time"><br>
+                    </div>
+                    <div class="web left_column">
+                        <label for="web">Website</label><br>
+                        <input type="url" name="web" placeholder="https://example.com"><br>
+                    </div>
+                    <div class="right_column">
+                        <label for="budget">Budget (rough)</label><br>
+                        <input type="range" name="budget" min="0" max="5" required>
+                        <p>1=Small - 5=Large</p><br>
+                    </div>
+                    <div class="file both_columns">
+                        <label for="attached">Attachment (RFP, brief, etc.)</label><br>
+                        <input type="file" name="attached" required><br>
+                    </div>
+                    <div class="help both_columns">
+                        <p>How can we help?</p>
+                        <input type="radio" name="help">
+                        <label for="demo">Demo</label>
+                        <input type="radio" name="help">
+                        <label for="quote">Quote</label>
+                        <input type="radio" name="help">
+                        <label for="quote">Support</label><br>
+                    </div>
+                    <div class="help both_columns">
+                        <input type="checkbox" name="subscribe">
+                        <label for="subscribe">Subscribe to newsletter</label>
+                        <input type="checkbox" name="consent" required>
+                        <label for="consent">I consent to this website storing my submitted information</label><br>
+                    </div>
+                    <div class="form-buttons right_column">
+                        <button type="submit" style="float: right;" class="form-button form-button-submit">Send
+                            Message</button>
+                        <button type="reset" style="float: right;" class="form-button">Reset</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© Your First Project at Dev.al, built with pure HTML & CSS for learning.</p>
+    </footer>
+</body>
+
+</html>
